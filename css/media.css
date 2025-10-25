@@ -1,0 +1,135 @@
+@media screen and (min-width: 576px) {
+    .sm-d-none {
+        display: none;
+    }
+
+    .sm-d-block {
+        display: block;
+    }
+
+    .sm-w25 {
+        width: 25%;
+    }
+
+    .sm-w33 {
+        width: 33.3333%;
+    }
+
+    .sm-w50 {
+        width: 50%;
+    }
+
+    .sm-w100 {
+        width: 100%;
+    }
+
+
+}
+
+@media screen and (min-width: 768px) {
+    .md-d-none {
+        display: none;
+    }
+
+    .md-d-block {
+        display: block;
+    }
+
+    .md-w25 {
+        width: 25%;
+    }
+
+    .md-w33 {
+        width: 33.3333%;
+    }
+
+    .md-w50 {
+        width: 50%;
+    }
+
+    .md-w100 {
+        width: 100%;
+    }
+
+}
+
+@media screen and (min-width: 1024px) {
+    .lg-d-none {
+        display: none;
+    }
+
+    .lg-d-block {
+        display: block;
+    }
+
+    .lg-w25 {
+        width: 25%;
+    }
+
+    .lg-w33 {
+        width: 33.3333%;
+    }
+
+    .lg-w50 {
+        width: 50%;
+    }
+
+    .lg-w100 {
+        width: 100%;
+    }
+
+}
+
+@media screen and (min-width: 1200px) {
+    .xl-d-none {
+        display: none;
+    }
+
+    .xl-d-block {
+        display: block;
+    }
+
+    .xl-w25 {
+        width: 25%;
+    }
+
+    .xl-w33 {
+        width: 33.3333%;
+    }
+
+    .xl-w50 {
+        width: 50%;
+    }
+
+    .xl-w100 {
+        width: 100%;
+    }
+
+}
+
+0 @media screen and (min-width: 1400px) {
+    .xxl-d-none {
+        display: none;
+    }
+
+    .xxl-d-block {
+        display: block;
+    }
+
+    .xxl-w25 {
+        width: 25%;
+    }
+
+    .xxl-w33 {
+        width: 33.3333%;
+    }
+
+    .xxl-w50 {
+        width: 50%;
+    }
+
+    .xxl-w100 {
+        width: 100%;
+    }
+
+}
