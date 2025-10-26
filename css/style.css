@@ -1222,9 +1222,34 @@ a.ing:hover {
 }
 
 
-/*media*/
 
 
+@media (max-width: 1024px) {
+
+    .button-link {
+        display: block;
+    }
+
+    .links,
+    .sub {
+        display: none !important;
+    }
+
+    .sub {
+        width: 100%;
+    }
+}
+
+@media (min-width: 1025px) {
+    .button-link {
+        display: none;
+    }
+
+    .links,
+    .sub {
+        display: block;
+    }
+}
 
 
 @media screen and (max-width: 1200px) {
